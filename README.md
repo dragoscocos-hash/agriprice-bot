@@ -1,0 +1,1 @@
+# AgriPrice Bot\n\nWhatsApp bot for India farmers: Daily crop prices from data.gov mandis.\n\n## Run\nnpm i\nnode index.js → Scan QR\n\n## Test\nrice Delhi → Prices!\n\nNosfe MVP 2026-02-05
